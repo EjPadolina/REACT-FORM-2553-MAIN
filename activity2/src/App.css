@@ -1,0 +1,100 @@
+
+/*AI SIR NAG DESIGN HAHAHA*/
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: linear-gradient(180deg, rgba(10,14,22,0.6), transparent 40%), var(--bg);
+  color: var(--text);
+}
+
+#root > div {
+  width: 100%;
+  max-width: 760px;
+  background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+  border-radius: 14px;
+  padding: 2.2rem;
+  box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+  backdrop-filter: blur(6px) saturate(120%);
+}
+
+h1 {
+  margin: 0 0 1rem 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.4px;
+  color: var(--text);
+  text-align: center;
+}
+
+input[type="text"] {
+  width: calc(100% - 120px);
+  max-width: 520px;
+  padding: 0.7rem 0.9rem;
+  margin: 0.2rem 0.6rem 0.2rem 0;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.06);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 1rem;
+  outline: none;
+  transition: box-shadow 0.18s, border-color 0.18s, transform 0.08s;
+}
+input[type="text"]::placeholder { color: var(--muted); }
+input[type="text"]:focus { box-shadow: 0 6px 18px rgba(100,108,255,0.08); border-color: var(--accent); }
+
+button {
+  border-radius: 10px;
+  padding: 0.65rem 1rem;
+  margin-left: 0.3rem;
+  border: 1px solid transparent;
+  background: linear-gradient(180deg, var(--accent), rgba(100,108,255,0.9));
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 120ms ease, box-shadow 160ms ease;
+}
+button:hover { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(100,108,255,0.12); }
+button:active { transform: translateY(0); }
+
+
+ul { list-style: none; padding: 0; margin: 1rem 0 0 0; }
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  background: var(--card);
+  padding: 0.65rem 0.9rem;
+  border-radius: 8px;
+  margin-bottom: 0.6rem;
+  color: var(--text);
+}
+li button { background: transparent; color: var(--accent); border: 1px solid rgba(100,108,255,0.12); padding: 0.45rem 0.6rem; border-radius: 8px; font-weight: 600; }
+li button:hover { background: rgba(100,108,255,0.06); }
+
+
+@media (max-width: 520px) {
+  input[type="text"] { width: 100%; margin: 0 0 0.6rem 0; }
+  button { width: 100%; margin-left: 0; }
+  #root > div { padding: 1rem; }
+  h1 { font-size: 1.25rem; }
+}
+
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover { filter: drop-shadow(0 0 2em #646cffaa); }
+.logo.react:hover { filter: drop-shadow(0 0 2em #61dafbaa); }
+
+@keyframes logo-spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo { animation: logo-spin infinite 20s linear; }
+}
